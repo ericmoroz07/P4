@@ -1,0 +1,322 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #C8102E !important;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 5px solid #FFD700;
+}
+
+header h1 {
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #006600 !important;
+    padding: 15px;
+}
+
+nav .nav-link {
+    color: white !important;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 20px;
+}
+
+nav .nav-link:hover {
+    color: #FFD700 !important;
+}
+
+/* Main Content */
+main {
+    background-color: #f5f5f5;
+}
+
+/* Main Image */
+main img {
+    border-radius: 10px;
+    border: 4px solid #C8102E;
+}
+
+/* Main Heading */
+main h2 {
+    color: #C8102E;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+/* Main Paragraph */
+main p {
+    font-size: 18px;
+    color: #333333;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #C8102E;
+    border-color: #C8102E;
+    color: white;
+    padding: 10px 25px;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #006600;
+    border-color: #006600;
+    color: white;
+}
+
+/* Cards Section */
+#explore {
+    padding: 20px;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    border: 2px solid #006600;
+    border-radius: 10px;
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+/* Card Body */
+.card-body {
+    padding: 25px;
+}
+
+/* Card Titles */
+.card-title {
+    color: #C8102E;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Card Paragraphs */
+.card-text {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+/* Card Hover Effect */
+.card:hover {
+    border-color: #FFD700;
+}
+
+/* Footer */
+footer {
+    background-color: #006600 !important;
+    color: white;
+    padding: 20px;
+    border-top: 5px solid #FFD700;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* Biography Page */
+main section {
+    padding: 20px;
+}
+
+main section h2 {
+    color: #C8102E;
+    margin-bottom: 20px;
+}
+
+main section p {
+    line-height: 1.8;
+}
+
+main section img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Career Page */
+
+main h3 {
+    color: #006600;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+main section {
+    padding: 20px;
+}
+
+main section img {
+    border-radius: 10px;
+}
+
+table {
+    background-color: white;
+}
+
+table th {
+    background-color: #006600 !important;
+    color: white !important;
+}
+
+table td {
+    padding: 12px;
+}
+
+/* Two-Tier Navigation Dropdown */
+
+.dropdown {
+    position: relative;
+}
+
+/* Hide Dropdown Initially */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #006600;
+    border: 2px solid #FFD700;
+    min-width: 150px;
+    z-index: 1000;
+}
+
+/* Show Dropdown When Hovering */
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    display: block;
+}
+
+/* Dropdown Links */
+.dropdown-item {
+    color: white;
+    padding: 10px 20px;
+}
+
+/* Dropdown Hover */
+.dropdown-item:hover {
+    background-color: #C8102E;
+    color: white;
+}
+
+/* Dropdown Menu */
+.submenu {
+    position: relative;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: #006600;
+    list-style: none;
+    padding: 0;
+    min-width: 150px;
+    z-index: 100;
+}
+
+.submenu:hover .dropdown,
+.submenu:focus-within .dropdown {
+    display: block;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown a:hover {
+    background-color: #C8102E;
+    color: #FFD700;
+}
+
+/* Contact Page */
+
+form {
+    background-color: white;
+    padding: 30px;
+    border: 2px solid #006600;
+    border-radius: 10px;
+}
+
+.form-label {
+    color: #006600;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.form-control {
+    border: 1px solid #006600;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #C8102E;
+    box-shadow: 0 0 5px #C8102E;
+}
+
+/* Achievements Page */
+
+main ul {
+    font-size: 18px;
+    line-height: 2;
+}
+
+main section {
+    padding: 20px;
+}
+
+main section h2 {
+    color: #C8102E;
+    margin-bottom: 20px;
+}
+
+main section img {
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+main section ul li {
+    margin-bottom: 8px;
+}
+
+/* Mobile Navigation */
+.navbar-toggler {
+    background-color: white;
+    border: 2px solid #FFD700;
+}
+
+.navbar-toggler-icon {
+    color: black;
+}
+/* Mobile Dropdown */
+@media (max-width: 991px) {
+    .submenu .dropdown {
+        display: block;
+        position: static;
+        background-color: #006600;
+        border: none;
+        padding-left: 20px;
+    }
+
+    .dropdown a {
+        color: white;
+        font-size: 16px;
+    }
+}
